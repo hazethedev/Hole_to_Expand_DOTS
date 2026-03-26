@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8389926287726650482
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8389926287726650486}
+  - component: {fileID: 8389926287726650487}
+  - component: {fileID: 8389926287726650484}
+  - component: {fileID: 8389926287726650485}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8389926287726650486
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8389926287726650482}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -79.65887, y: 42.798077, z: -7.394968}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8389926287726650487
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8389926287726650482}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a33dfc1d73250a74fbd547f49a30ca94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  currentMoney: 0
+  moneyEarnedInLevel: 0
+  multiplier: 1
+  _inGameEventChannel: {fileID: 11400000, guid: c7c734c8b702a7744b377298fa80ca5a,
+    type: 2}
+  m_Incrementals:
+  - {fileID: 11400000, guid: b2d3ad86a9f42984996e1f0c2bb5d4f9, type: 2}
+  - {fileID: 11400000, guid: ba78eab4251848f44bd2c152d0ecc2b1, type: 2}
+  - {fileID: 11400000, guid: 2f7e268835618e84b9b93bd14f09ac96, type: 2}
+  minScoreToEndLevel: 500
+  _finishBase: {fileID: 0}
+--- !u!114 &8389926287726650484
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8389926287726650482}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7edfabfe1ed56649a611b3faa52bddc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dataFilePath: hole_to_expand_dots_data
+  refresh: 0
+--- !u!114 &8389926287726650485
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8389926287726650482}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e7a426857e24644a8e9e36fb314deca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  isActive: 1
